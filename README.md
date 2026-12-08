@@ -24,6 +24,12 @@
 
 [下载 ATanswer-Source-Windows-v1.0.0.zip](https://github.com/zit0ng/ATanswer/releases/latest/download/ATanswer-Source-Windows-v1.0.0.zip)
 
+## 视频教程
+
+[![ATanswer 使用教程](docs/video-tutorial-cover.png)](https://github.com/zit0ng/ATanswer/releases/download/v1.0.0/ATanswer-Usage-Tutorial.mp4)
+
+点击封面观看视频教程。
+
 
 ![主界面](docs/screenshot-main.png)
 
